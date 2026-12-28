@@ -181,3 +181,5 @@ replace (
 	github.com/syndtr/goleveldb => github.com/syndtr/goleveldb v1.0.1-0.20210819022825-2ae1ddf74ef7
 	github.com/wercker/journalhook => github.com/wercker/journalhook v0.0.0-20230927020745-64542ffa4117
 )
+
+replace golang.org/x/crypto v0.21.0 => patch.socket.dev/gopatch/a9eeae29-497e-4c8d-a6e5-eb0a11799bb7 v0.21.0-socketpatch.1
